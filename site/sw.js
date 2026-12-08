@@ -1,4 +1,4 @@
-var CACHE = 'muraje-v4';
+var CACHE = 'muraje-v5';
 var PREFIX = 'muraje-';
 var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', function (e) {

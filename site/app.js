@@ -94,9 +94,12 @@
     var diff = c.due - Date.now();
     if (diff <= 0) return 'مستحقة';
     var d = Math.ceil(diff / DAY);
-    if (diff < 3600000) return 'بعد ' + ar(Math.max(1, Math.round(diff / 60000))) + ' دقيقة';
+    if (diff < 3600000) {
+      var mins = Math.max(1, Math.round(diff / 60000));
+      return 'بعد ' + (mins === 1 ? 'دقيقة' : mins === 2 ? 'دقيقتين' : mins <= 10 ? ar(mins) + ' دقائق' : ar(mins) + ' دقيقة');
+    }
     if (d <= 1) return 'غدًا';
-    return 'بعد ' + ar(d) + ' يوم';
+    return 'بعد ' + (d === 2 ? 'يومين' : d <= 10 ? ar(d) + ' أيام' : ar(d) + ' يومًا');
   }
 
   /* ---------- الهيكل ---------- */

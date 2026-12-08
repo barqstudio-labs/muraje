@@ -105,7 +105,9 @@
     var app = el('div', 'app');
     var head = el('header', 'top');
     var brand = el('div', 'brand');
-    brand.appendChild(el('span', 'logo', 'م'));
+    var lg = el('span', 'logo');
+    lg.innerHTML = '<svg viewBox="0 0 32 32" width="46" height="46" aria-hidden="true"><defs><linearGradient id="mj" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b74ee"/><stop offset="1" stop-color="#372fa8"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#mj)"/><rect x="6.4" y="11.2" width="13" height="10.4" rx="2.6" fill="none" stroke="#fff" stroke-width="2" opacity=".55" transform="rotate(-9 13 16.4)"/><rect x="11.6" y="12.6" width="13.6" height="10.8" rx="2.8" fill="#fff"/><path d="M14.6 16.6h7.6M14.6 20.2h4.6" stroke="#372fa8" stroke-width="1.9" stroke-linecap="round" opacity=".6"/></svg>';
+    brand.appendChild(lg);
     var bt = el('div');
     bt.appendChild(el('h1', null, 'مُراجِع'));
     bt.appendChild(el('p', null, 'بطاقات مراجعة بالتكرار المتباعد'));

@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+  workflow_run:
+    workflows: ["icons"]
+    types: [completed]
 permissions:
   contents: read
   pages: write

@@ -550,6 +550,7 @@
     var info = el('div', 'panel');
     info.appendChild(el('h3', null, 'نسخة احتياطية'));
     info.appendChild(el('p', null, 'كل شيء محفوظ في هذا المتصفح فقط. خُد نسخة قبل تغيير الجهاز أو مسح بيانات المتصفح.'));
+    var lic = el('p', null, ''); lic.innerHTML = 'مفتوح المصدر (رخصة MIT) · <a href="LICENSE">الرخصة</a> · <a href="NOTICE.txt">الإشعارات</a>'; info.appendChild(lic);
     var exp = el('button', 'primary small', 'نزّل نسخة JSON');
     exp.addEventListener('click', function () { download('muraje-backup-' + new Date().toISOString().slice(0, 10) + '.json', JSON.stringify(db, null, 1), 'application/json'); });
     info.appendChild(exp);
